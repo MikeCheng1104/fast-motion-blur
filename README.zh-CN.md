@@ -35,7 +35,7 @@
 
 下载的插件**只做了临时（ad-hoc）签名，没有经过苹果公证**。macOS 会给下载的文件打上隔离标记，需要你自己用命令清除。请确认信任这个下载来源再操作；也可以自己从源码编译。
 
-1. 在 Releases 页面下载 `FastMotionBlur-<version>-macOS-arm64.zip` 并解压。
+1. 在 [Releases 页面](https://github.com/MikeCheng1104/fast-motion-blur/releases/latest)下载 `FastMotionBlur-<version>-macOS-arm64.zip` 并解压。
 2. 退出 Premiere Pro。
 3. 打开“终端”，`cd` 进入解压出来的文件夹，运行：
 

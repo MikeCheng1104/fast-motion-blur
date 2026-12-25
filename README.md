@@ -35,7 +35,7 @@ There is no Windows or Intel Mac version.
 
 The download is **ad-hoc signed and not notarized by Apple**. macOS marks downloaded files as quarantined, so you have to clear that mark yourself. Only do this if you trust the download; you can also build from source.
 
-1. Download `FastMotionBlur-<version>-macOS-arm64.zip` from the Releases page and unzip it.
+1. Download `FastMotionBlur-<version>-macOS-arm64.zip` from the [Releases page](https://github.com/MikeCheng1104/fast-motion-blur/releases/latest) and unzip it.
 2. Quit Premiere Pro.
 3. In Terminal, `cd` into the unzipped folder and run:
 
