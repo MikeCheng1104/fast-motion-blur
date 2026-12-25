@@ -1,0 +1,6 @@
+out/
+.build/
+.swiftpm/
+.DS_Store
+# Adobe's SDK must never be committed (its licence forbids redistribution).
+sdk/

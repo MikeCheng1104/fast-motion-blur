@@ -1,0 +1,8 @@
+# ThreadSanitizer suppressions for plugin/bridge tests and the --sanitize=thread plugin build.
+#
+# SyncWait (Sources/BlurEngine/SyncBlur.swift) is created on the render thread and filled in by a Metal
+# completion handler on a Metal thread. Metal hands the handler over through system code that TSan does not
+# instrument, so it cannot see the ordering and reports the lock-protected write in SyncWait.finish against
+# the creation in SyncWait.init. Every access to its field is under its own lock; the report is a false
+# positive from the hand-over, not a race in our code. Only that one function is named.
+race:SyncWait.finish
