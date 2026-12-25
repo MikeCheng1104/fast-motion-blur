@@ -2,11 +2,11 @@
 
 English | [简体中文](README.zh-CN.md)
 
+![Quarter-speed comparison: no blur, Fast Motion Blur, RSMB](docs/images/no-blur-vs-fast-motion-blur-vs-rsmb.webp)
+
+*The same clip played at quarter speed: no blur, Fast Motion Blur, RSMB (ReelSmart Motion Blur). All three are Premiere Pro exports of a 120 fps recording, cropped to the middle of the picture; both effects at Blur Amount 1.5 (RSMB: Motion Sensitivity 70). Game footage: VALORANT, property of Riot Games.*
+
 A native motion blur effect for Adobe Premiere Pro on Apple Silicon Macs, made for fast FPS montages. You drag it onto a clip and set one slider. It estimates motion between neighbouring frames with Apple's VideoToolbox optical flow and draws the blur on the GPU with Metal. Everything runs on your Mac.
-
-![One frame of a fast flick: Fast Motion Blur on the left, RSMB on the right](docs/images/2026-11-22-stage1-flick-ours-vs-rsmb.png)
-
-*One frame from a fast flick: Fast Motion Blur (left, labelled OURS) and RSMB (right). Ours was rendered by the same blur engine in a test program outside Premiere. Game footage: VALORANT, property of Riot Games.*
 
 ## Speed
 

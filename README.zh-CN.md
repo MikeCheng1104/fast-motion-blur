@@ -2,11 +2,11 @@
 
 [English](README.md) | 简体中文
 
+![四分之一速度对比：无模糊、Fast Motion Blur、RSMB](docs/images/no-blur-vs-fast-motion-blur-vs-rsmb.webp)
+
+*同一段素材，放慢到四分之一速度：从左到右是无模糊、Fast Motion Blur、RSMB（ReelSmart Motion Blur）。三份都是 Premiere Pro 导出的 120 fps 画面，只裁了中间部分；两个效果的 Blur Amount 都是 1.5（RSMB：Motion Sensitivity 70）。游戏画面来自 VALORANT（无畏契约），版权归 Riot Games 所有。*
+
 给 Apple 芯片 Mac 上的 Adobe Premiere Pro 做的原生动态模糊效果，面向节奏很快的 FPS 游戏集锦。拖到片段上，调一个滑块就行。它用苹果 VideoToolbox 的光流估算相邻帧之间的运动，再用 Metal 在 GPU 上画出模糊。所有处理都在你自己的电脑上完成。
-
-![快速甩枪时的一帧：左边是 Fast Motion Blur，右边是 RSMB](docs/images/2026-11-22-stage1-flick-ours-vs-rsmb.png)
-
-*快速甩枪时的一帧：左边（标着 OURS）是 Fast Motion Blur，右边是 RSMB。左图由同一套模糊引擎在 Premiere 之外的测试程序里渲染。游戏画面来自 VALORANT（无畏契约），版权归 Riot Games 所有。*
 
 ## 速度
 
